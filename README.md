@@ -10,7 +10,8 @@ für die Webfonts benötigt.
 
 ## Installieren
 
-1. `Wuerfeltimer.apk` aus dem Release „Würfeltimer 1.0 (APK)“ auf das Handy laden.
+1. `releases/Wuerfeltimer.apk` auf das Handy laden (Datei auf GitHub öffnen und
+   herunterladen).
 2. Installation aus unbekannten Quellen erlauben, falls Android danach fragt.
 3. APK antippen und installieren – danach erscheint „Würfeltimer“ auf dem
    Startbildschirm.
